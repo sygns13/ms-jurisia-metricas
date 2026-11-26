@@ -76,6 +76,6 @@ public class ResponseAdminDemandasPorInstancia {
     @Schema(description = "Fecha de la última ejecución del periodo")
     private LocalDateTime fechaUltimaOperacion;
 
-    @Schema(description = "Modelos de IA utilizados, separados por coma", example = "gemini-4-argon")
+    @Schema(description = "Modelos de IA utilizados, separados por coma", example = "gemini-4-neon")
     private String modelosUtilizados;
 }
